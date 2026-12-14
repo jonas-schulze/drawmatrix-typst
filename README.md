@@ -9,7 +9,7 @@ Inspired by the LaTeX package [of the same name][drawmatrix].
 </picture>
 
 ```typ
-#import "@preview/drawmatrix:0.1.0": drawmatrix
+#import "@preview/drawmatrix:0.2.0": drawmatrix
 
 #let dm = drawmatrix.with(stroke: black.lighten(50%))
 #let dmbig = dm.with(scale: 2, upper: true)
