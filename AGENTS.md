@@ -50,7 +50,7 @@ If it affects existing documents, describe what to do in the migration guide of 
   Then edit the generated `test.typ`, and import the package via `/src/lib.typ`.
 - For a bug fix, check that the new test fails without the fix.
 - Update references only for intended changes, and look at the images before and after.
-- A test with a `ref.typ` (e.g. `rect`) is compared to the output of that file.
+- A test with a `ref.typ` (e.g. `scale`) is compared to the output of that file.
   Its `ref/` directory is generated and must not be committed.
 - CI tests several Typst versions, see `.github/workflows/tests.yml`.
   Avoid features that are missing in the oldest one.
