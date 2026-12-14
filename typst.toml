@@ -22,6 +22,7 @@ exclude = [
   "tests",
   ".typstignore",
   "Justfile",
+  "AGENTS.md",
   "thumbnail-dark.svg",
   "thumbnail-light.svg",
 ]
